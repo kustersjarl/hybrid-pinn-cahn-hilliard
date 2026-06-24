@@ -1,0 +1,11 @@
+[general]
+name = "hybrid_data_weight_10000"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 40
+activation = "tanh"
+
+[loss_weights]
+data = 10000.0

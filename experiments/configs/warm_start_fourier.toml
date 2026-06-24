@@ -1,0 +1,9 @@
+[general]
+name = "warm_start_fourier"
+
+[architecture]
+k_features = 10
+
+[loss_weights]
+data = 0.0
+

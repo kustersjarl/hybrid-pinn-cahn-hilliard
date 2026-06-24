@@ -1,0 +1,8 @@
+[general]
+name = "data_only_width_128"
+
+[architecture]
+hidden_layers = 6
+neurons = 128
+k_features = 0
+activation = "tanh"

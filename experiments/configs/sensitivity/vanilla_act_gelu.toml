@@ -1,0 +1,11 @@
+[general]
+name = "vanilla_act_gelu"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 0
+activation = "gelu"
+
+[loss_weights]
+data = 0.0

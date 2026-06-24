@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*/plotting_backup.ipynb
+*/hybridpinn_window.ipynb
+generate_sweep.py
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch
+*.pt
+*.pth
+
+# Data & outputs (regenerable)
+data/
+models/
+experiments/results
+experiments/figures
+experiments/sensitivity
+notebooks/figures
+experiments/*.json
+
+# Report
+report/
+
+# Generated outputs
+*.pdf
+!BEP_report.pdf  # Keep final thesis
+!draft.pdf # Kjeep prelim draft
+
+# local config
+local.toml
+
+# LaTeX auxiliary files
+report/build/
+report/figures
+*.aux
+*.log
+*.synctex.gz
+*.toc
+*.out
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lot
+*.lof
+*.nav
+*.snm
+*.vrb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Conda/virtualenv
+.conda/
+.venv/
+

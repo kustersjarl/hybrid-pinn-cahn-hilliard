@@ -1,0 +1,24 @@
+[general]
+name = "hybrid_snap_3_3_3"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 40
+activation = "tanh"
+
+[loss_weights]
+data = 1000.0
+
+[snapshots]
+times = [
+    1,
+    738,
+    1476,
+    1477,
+    1694,
+    1911,
+    1912,
+    5955,
+    9999,
+]

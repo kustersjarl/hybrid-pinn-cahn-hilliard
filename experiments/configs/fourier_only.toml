@@ -1,0 +1,5 @@
+[general]
+name = "fourier_only_pinn"
+
+[loss_weights]
+data = 0.0

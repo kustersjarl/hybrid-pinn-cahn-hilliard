@@ -1,0 +1,17 @@
+[project]
+name = "bep-cahn-hilliard"
+version = "0.1.0"
+description = "PINN-based solver for the Cahn-Hilliard equation"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.0",
+    "numpy",
+    "matplotlib",
+    "scipy",
+    "tqdm",
+    "pandas",
+    "seaborn",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]

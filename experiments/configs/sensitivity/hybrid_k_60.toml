@@ -1,0 +1,11 @@
+[general]
+name = "hybrid_k_60"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 60
+activation = "tanh"
+
+[loss_weights]
+data = 1000.0

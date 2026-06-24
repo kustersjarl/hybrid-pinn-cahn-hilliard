@@ -1,0 +1,11 @@
+[general]
+name = "hybrid_k_70"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 70
+activation = "tanh"
+
+[loss_weights]
+data = 1000.0

@@ -1,0 +1,14 @@
+[general]
+name = "vanilla_col_5500"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 0
+activation = "tanh"
+
+[loss_weights]
+data = 0.0
+
+[collocation-points]
+interior_points = 5500

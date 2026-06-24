@@ -1,0 +1,71 @@
+[general]
+seed = 42
+name = "hybrid_pinn" # load with .pt --- revisit for different named ones so we don't overwrite
+
+[physics]
+L_factor = 64 # factor for domain size, if domain size equivalent of PI, if not, just the domain size  -> L = L_factor * np.pi
+T = 1000 # time horizon
+kappa = 1
+noise = 0.1
+c0 = 0.5 # initial condition
+N = 128 # number of spatial grid points
+dt = 0.1
+M = 1
+
+[architecture]
+hidden_layers = 6
+k_features = 40 # amount of fourier features
+neurons = 256
+output = 2
+activation = "tanh"
+
+[training]
+epochs = 10000
+lr = 0.001
+scheduler = true # flag to turn optimizer on/off usefull for experimentation testing
+gamma = 0.5
+sch_step = 2000
+early_stopping = false
+patience = 500
+min_delta = 1e-6
+include_raw_x = false
+
+[annealing]
+# placeholder
+
+[time-windowing]
+#placeholder
+
+[collocation-points]
+interior_points = 5000
+boundary_condition = 100
+
+[loss_weights]
+data = 1000.0
+pde = 1.0
+bc = 10.0
+ic = 10.0
+
+[snapshots]
+times = [
+    100,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+] # factor 10, based on dt = 0.1
+
+[experiments]
+threshold_spinodal = 0.05
+phase_onset = 1477   # timestep index
+phase_end = 1912     # timestep index

@@ -1,0 +1,11 @@
+[general]
+name = "fourier_only_depth_10"
+
+[architecture]
+hidden_layers = 10
+neurons = 256
+k_features = 40
+activation = "tanh"
+
+[loss_weights]
+data = 0.0

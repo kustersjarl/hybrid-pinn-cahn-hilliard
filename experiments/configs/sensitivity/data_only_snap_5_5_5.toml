@@ -1,0 +1,30 @@
+[general]
+name = "data_only_snap_5_5_5"
+
+[architecture]
+hidden_layers = 6
+neurons = 256
+k_features = 0
+activation = "tanh"
+
+[loss_weights]
+data = 1000.0
+
+[snapshots]
+times = [
+    1,
+    369,
+    738,
+    1107,
+    1476,
+    1477,
+    1585,
+    1694,
+    1802,
+    1911,
+    1912,
+    3933,
+    5955,
+    7977,
+    9999,
+]

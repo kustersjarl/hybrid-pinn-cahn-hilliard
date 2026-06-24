@@ -1,0 +1,29 @@
+[general]
+name = "minimal_hybrid"
+
+[architecture]
+hidden_layers = 4
+k_features = 10
+neurons = 32
+
+[loss_weights]
+data = 1.0
+
+[snapshots]
+times = [
+    1,
+    369,
+    738,
+    1107,
+    1476,
+    1477,
+    1585,
+    1694,
+    1802,
+    1911,
+    1912,
+    3933,
+    5955,
+    7977,
+    9999,
+]

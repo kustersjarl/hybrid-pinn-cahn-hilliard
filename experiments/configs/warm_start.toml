@@ -1,0 +1,9 @@
+[general]
+name = "warm_start"
+
+[architecture]
+k_features = 0
+
+[loss_weights]
+data = 0.0
+

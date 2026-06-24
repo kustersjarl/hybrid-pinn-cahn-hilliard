@@ -1,0 +1,20 @@
+name: bep-cahn-hilliard
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - matplotlib
+  - seaborn
+  - scipy
+  - tqdm
+  - jupyter
+  - pip
+  - nomkl
+
+# Then install PyTorch manually — pick ONE:
+# CPU only:
+# pip install torch
+# CUDA (replace cu124 with your version):
+# pip install torch --index-url https://download.pytorch.org/whl/cu124

@@ -1,0 +1,11 @@
+[general]
+name = "vanilla_depth_9"
+
+[architecture]
+hidden_layers = 9
+neurons = 256
+k_features = 0
+activation = "tanh"
+
+[loss_weights]
+data = 0.0

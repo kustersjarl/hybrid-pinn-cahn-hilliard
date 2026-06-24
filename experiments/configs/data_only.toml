@@ -1,0 +1,8 @@
+[general]
+name = "data_only_pinn"
+
+[architecture]
+k_features = 0
+
+[loss_weights]
+data = 1000.0

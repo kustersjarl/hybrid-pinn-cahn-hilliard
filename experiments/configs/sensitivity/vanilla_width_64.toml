@@ -1,0 +1,11 @@
+[general]
+name = "vanilla_width_64"
+
+[architecture]
+hidden_layers = 6
+neurons = 64
+k_features = 0
+activation = "tanh"
+
+[loss_weights]
+data = 0.0
