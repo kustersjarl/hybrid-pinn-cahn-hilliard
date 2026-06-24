@@ -28,10 +28,6 @@ experiments/*.json
 # Report
 report/
 
-# Generated outputs
-*.pdf
-!BEP_report.pdf  # Keep final thesis
-!draft.pdf # Kjeep prelim draft
 
 # local config
 local.toml
